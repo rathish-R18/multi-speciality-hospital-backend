@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.examly.springapp.SpringappApplicationTests" time="6.96" tests="79" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/coder/project/workspace/springapp/target/test-classes:/home/coder/project/workspace/springapp/target/classes:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.4.12/spring-boot-starter-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter/3.4.12/spring-boot-starter-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.4.12/spring-boot-starter-logging-3.4.12.jar:/home/coder/.m2/repository/ch/qos/logback/logback-classic/1.5.21/logback-classic-1.5.21.jar:/home/coder/.m2/repository/ch/qos/logback/logback-core/1.5.21/logback-core-1.5.21.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/coder/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/coder/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/coder/.m2/repository/org/yaml/snakeyaml/2.3/snakeyaml-2.3.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.4.12/spring-boot-starter-jdbc-3.4.12.jar:/home/coder/.m2/repository/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar:/home/coder/.m2/repository/org/springframework/spring-jdbc/6.2.14/spring-jdbc-6.2.14.jar:/home/coder/.m2/repository/org/hibernate/orm/hibernate-core/6.6.36.Final/hibernate-core-6.6.36.Final.jar:/home/coder/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/coder/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/coder/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/home/coder/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/home/coder/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/home/coder/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/home/coder/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/coder/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/home/coder/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/coder/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/coder/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-jpa/3.4.12/spring-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-commons/3.4.12/spring-data-commons-3.4.12.jar:/home/coder/.m2/repository/org/springframework/spring-orm/6.2.14/spring-orm-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-context/6.2.14/spring-context-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-aop/6.2.14/spring-aop-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-tx/6.2.14/spring-tx-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-beans/6.2.14/spring-beans-6.2.14.jar:/home/coder/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/coder/.m2/repository/org/springframework/spring-aspects/6.2.14/spring-aspects-6.2.14.jar:/home/coder/.m2/repository/org/aspectj/aspectjweaver/1.9.25/aspectjweaver-1.9.25.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.4.12/spring-boot-starter-web-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.4.12/spring-boot-starter-json-3.4.12.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.18.5/jackson-databind-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.18.5/jackson-annotations-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.5/jackson-core-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.5/jackson-datatype-jdk8-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.5/jackson-datatype-jsr310-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.5/jackson-module-parameter-names-2.18.5.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.4.12/spring-boot-starter-tomcat-3.4.12.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.49/tomcat-embed-core-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.49/tomcat-embed-el-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.49/tomcat-embed-websocket-10.1.49.jar:/home/coder/.m2/repository/org/springframework/spring-web/6.2.14/spring-web-6.2.14.jar:/home/coder/.m2/repository/io/micrometer/micrometer-observation/1.14.13/micrometer-observation-1.14.13.jar:/home/coder/.m2/repository/io/micrometer/micrometer-commons/1.14.13/micrometer-commons-1.14.13.jar:/home/coder/.m2/repository/org/springframework/spring-webmvc/6.2.14/spring-webmvc-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-expression/6.2.14/spring-expression-6.2.14.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-devtools/3.4.12/spring-boot-devtools-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot/3.4.12/spring-boot-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.4.12/spring-boot-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.4.12/spring-boot-starter-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test/3.4.12/spring-boot-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.4.12/spring-boot-test-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/coder/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/home/coder/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/coder/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/coder/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/coder/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/coder/.m2/repository/org/assertj/assertj-core/3.26.3/assertj-core-3.26.3.jar:/home/coder/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/coder/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/home/coder/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/home/coder/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:/home/coder/.m2/repository/org/mockito/mockito-core/5.14.2/mockito-core-5.14.2.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy-agent/1.15.11/byte-buddy-agent-1.15.11.jar:/home/coder/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/coder/.m2/repository/org/mockito/mockito-junit-jupiter/5.14.2/mockito-junit-jupiter-5.14.2.jar:/home/coder/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/coder/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/coder/.m2/repository/org/springframework/spring-core/6.2.14/spring-core-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-jcl/6.2.14/spring-jcl-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-test/6.2.14/spring-test-6.2.14.jar:/home/coder/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:"/>
+    <property name="java.vm.vendor" value="Debian"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://tracker.debian.org/openjdk-17"/>
+    <property name="user.timezone" value="Etc/UTC"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter8462478612424787139.jar /home/coder/project/workspace/springapp/target/surefire 2025-12-27T09-34-11_502-jvmRun1 surefire5118082529846506476tmp surefire_015064003700228606719tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/coder/project/workspace/springapp/target/test-classes:/home/coder/project/workspace/springapp/target/classes:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.4.12/spring-boot-starter-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter/3.4.12/spring-boot-starter-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.4.12/spring-boot-starter-logging-3.4.12.jar:/home/coder/.m2/repository/ch/qos/logback/logback-classic/1.5.21/logback-classic-1.5.21.jar:/home/coder/.m2/repository/ch/qos/logback/logback-core/1.5.21/logback-core-1.5.21.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/coder/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/coder/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/coder/.m2/repository/org/yaml/snakeyaml/2.3/snakeyaml-2.3.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.4.12/spring-boot-starter-jdbc-3.4.12.jar:/home/coder/.m2/repository/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar:/home/coder/.m2/repository/org/springframework/spring-jdbc/6.2.14/spring-jdbc-6.2.14.jar:/home/coder/.m2/repository/org/hibernate/orm/hibernate-core/6.6.36.Final/hibernate-core-6.6.36.Final.jar:/home/coder/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/coder/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/coder/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/home/coder/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/home/coder/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/home/coder/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/home/coder/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/coder/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/home/coder/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/coder/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/coder/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-jpa/3.4.12/spring-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-commons/3.4.12/spring-data-commons-3.4.12.jar:/home/coder/.m2/repository/org/springframework/spring-orm/6.2.14/spring-orm-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-context/6.2.14/spring-context-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-aop/6.2.14/spring-aop-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-tx/6.2.14/spring-tx-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-beans/6.2.14/spring-beans-6.2.14.jar:/home/coder/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/coder/.m2/repository/org/springframework/spring-aspects/6.2.14/spring-aspects-6.2.14.jar:/home/coder/.m2/repository/org/aspectj/aspectjweaver/1.9.25/aspectjweaver-1.9.25.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.4.12/spring-boot-starter-web-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.4.12/spring-boot-starter-json-3.4.12.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.18.5/jackson-databind-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.18.5/jackson-annotations-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.5/jackson-core-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.5/jackson-datatype-jdk8-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.5/jackson-datatype-jsr310-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.5/jackson-module-parameter-names-2.18.5.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.4.12/spring-boot-starter-tomcat-3.4.12.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.49/tomcat-embed-core-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.49/tomcat-embed-el-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.49/tomcat-embed-websocket-10.1.49.jar:/home/coder/.m2/repository/org/springframework/spring-web/6.2.14/spring-web-6.2.14.jar:/home/coder/.m2/repository/io/micrometer/micrometer-observation/1.14.13/micrometer-observation-1.14.13.jar:/home/coder/.m2/repository/io/micrometer/micrometer-commons/1.14.13/micrometer-commons-1.14.13.jar:/home/coder/.m2/repository/org/springframework/spring-webmvc/6.2.14/spring-webmvc-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-expression/6.2.14/spring-expression-6.2.14.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-devtools/3.4.12/spring-boot-devtools-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot/3.4.12/spring-boot-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.4.12/spring-boot-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.4.12/spring-boot-starter-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test/3.4.12/spring-boot-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.4.12/spring-boot-test-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/coder/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/home/coder/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/coder/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/coder/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/coder/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/coder/.m2/repository/org/assertj/assertj-core/3.26.3/assertj-core-3.26.3.jar:/home/coder/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/coder/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/home/coder/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/home/coder/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:/home/coder/.m2/repository/org/mockito/mockito-core/5.14.2/mockito-core-5.14.2.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy-agent/1.15.11/byte-buddy-agent-1.15.11.jar:/home/coder/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/coder/.m2/repository/org/mockito/mockito-junit-jupiter/5.14.2/mockito-junit-jupiter-5.14.2.jar:/home/coder/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/coder/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/coder/.m2/repository/org/springframework/spring-core/6.2.14/spring-core-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-jcl/6.2.14/spring-jcl-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-test/6.2.14/spring-test-6.2.14.jar:/home/coder/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/coder"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/coder/project/workspace/springapp"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter8462478612424787139.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.17+10-Debian-1deb11u1"/>
+    <property name="user.name" value="coder"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.6.105+"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/coder/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.debian.org/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="17.0.17"/>
+    <property name="user.dir" value="/home/coder/project/workspace/springapp"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="14548"/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Debian"/>
+    <property name="java.vm.version" value="17.0.17+10-Debian-1deb11u1"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Day3_test_Controller_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.45">
+    <system-out><![CDATA[09:34:12.432 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.examly.springapp.SpringappApplicationTests]: SpringappApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+09:34:12.567 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.examly.springapp.SpringappApplication for test class com.examly.springapp.SpringappApplicationTests
+09:34:12.717 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.4.12)
+
+2025-12-27T09:34:12.992Z  INFO 14548 --- [           main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 14548 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T09:34:13.036Z  INFO 14548 --- [           main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T09:34:13.816Z  INFO 14548 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T09:34:13.879Z  INFO 14548 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 5 JPA repository interfaces.
+2025-12-27T09:34:14.410Z  INFO 14548 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T09:34:14.472Z  INFO 14548 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T09:34:14.503Z  INFO 14548 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T09:34:14.752Z  INFO 14548 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T09:34:14.778Z  INFO 14548 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T09:34:14.938Z  INFO 14548 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@da22aa
+2025-12-27T09:34:14.940Z  INFO 14548 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T09:34:14.969Z  WARN 14548 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T09:34:14.970Z  WARN 14548 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T09:34:14.996Z  INFO 14548 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T09:34:15.808Z  INFO 14548 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: alter table appointment drop foreign key FKoeb98n82eph1dx43v3y2bcmsl
+Hibernate: alter table appointment drop foreign key FK4apif2ewfyf14077ichee8g06
+Hibernate: alter table medical_record drop foreign key FKt0lf3feuiurr73bpln2n6x0v
+Hibernate: drop table if exists admin
+Hibernate: drop table if exists appointment
+Hibernate: drop table if exists doctor
+Hibernate: drop table if exists medical_record
+Hibernate: drop table if exists patient
+Hibernate: create table admin (admin_id bigint not null, primary key (admin_id)) engine=InnoDB
+Hibernate: create table appointment (appointment_time datetime(6), doctor_id bigint, id bigint not null auto_increment, patient_id bigint, notes varchar(255), status varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table doctor (room_number integer not null, id bigint not null auto_increment, email varchar(255), name varchar(255), phone varchar(255), specialization varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table medical_record (id bigint not null auto_increment, patient_id bigint, diagnosis varchar(255), prescription varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table patient (age integer not null, id bigint not null auto_increment, address varchar(255), email varchar(255), name varchar(255), phone varchar(255), primary key (id)) engine=InnoDB
+Hibernate: alter table appointment add constraint FKoeb98n82eph1dx43v3y2bcmsl foreign key (doctor_id) references doctor (id)
+Hibernate: alter table appointment add constraint FK4apif2ewfyf14077ichee8g06 foreign key (patient_id) references patient (id)
+Hibernate: alter table medical_record add constraint FKt0lf3feuiurr73bpln2n6x0v foreign key (patient_id) references patient (id)
+2025-12-27T09:34:16.182Z  INFO 14548 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T09:34:16.928Z  WARN 14548 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T09:34:17.436Z  INFO 14548 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T09:34:17.436Z  INFO 14548 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T09:34:17.438Z  INFO 14548 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-27T09:34:17.471Z  INFO 14548 --- [           main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 4.765 seconds (process running for 5.726)
+]]></system-out>
+  </testcase>
+  <testcase name="Day3_test_Model_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.006"/>
+  <testcase name="Day3_test_Service_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day3_test_Repository_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day4_test_DoctorModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day4_test_PatientModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day4_test_Appointment_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day4_test_MedicalRecord_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day4_test_Patient_Has_Entity_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="test_Patient_Has_Id_Annotation_On_Field" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_DoctorRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_test_PatientRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_test_AppointmentRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_test_MedicalRecordRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.037"/>
+  <testcase name="Day5_test_DoctorRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_test_PatientRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_test_AppointmentRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_test_MedicalRecordRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_AdminRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day6_test_DoctorController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_PatientController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_AppointmentController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_MedicalRecordController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_DoctorController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_PatientController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.046"/>
+  <testcase name="Day6_test_AppointmentController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day6_test_MedicalRecordController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_DoctorController_Has_PostMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_DoctorController_Has_GetMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_DoctorController_Has_PutMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_DoctorController_Has_DeleteMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_testCreateDoctor_NoBody_StatusBadRequest" classname="com.examly.springapp.SpringappApplicationTests" time="0.117"/>
+  <testcase name="Day6_testGetAllDoctor_StatusNoCotent" classname="com.examly.springapp.SpringappApplicationTests" time="0.156">
+    <system-out><![CDATA[2025-12-27T09:34:18.287Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getAllDoctors with args: []
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0
+2025-12-27T09:34:18.432Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getAllDoctors
+]]></system-out>
+  </testcase>
+  <testcase name="Day7_test_DoctorController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day7_test_PatientController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_AppointmentController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_MedicalRecordController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_AdminController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_DoctorController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day7_test_PatientController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_DoctorService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_PatientService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_AppointmentService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day8_test_MedicalRecordService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_AdminService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_DoctorServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_PatientServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day8_test_AppointmentServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_MedicalRecordServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_AdminServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_testAddDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.12">
+    <system-out><![CDATA[2025-12-27T09:34:18.523Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: addDoctor with args: [com.examly.springapp.model.Doctor@33e19be9]
+Hibernate: insert into doctor (email,name,phone,room_number,specialization) values (?,?,?,?,?)
+2025-12-27T09:34:18.574Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: addDoctor
+]]></system-out>
+  </testcase>
+  <testcase name="Day8_testGetAllDoctors" classname="com.examly.springapp.SpringappApplicationTests" time="0.015">
+    <system-out><![CDATA[2025-12-27T09:34:18.627Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getAllDoctors with args: []
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0
+2025-12-27T09:34:18.635Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getAllDoctors
+]]></system-out>
+  </testcase>
+  <testcase name="Day8_testGetDoctorById" classname="com.examly.springapp.SpringappApplicationTests" time="0.021">
+    <system-out><![CDATA[2025-12-27T09:34:18.646Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getDoctorById with args: [1]
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 where d1_0.id=?
+2025-12-27T09:34:18.659Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getDoctorById
+]]></system-out>
+  </testcase>
+  <testcase name="Day8_testUpdateDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.201">
+    <system-out><![CDATA[2025-12-27T09:34:18.667Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: updateDoctor with args: [1, com.examly.springapp.model.Doctor@3d1703f8]
+Hibernate: select count(*) from doctor d1_0 where d1_0.id=?
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 where d1_0.id=?
+Hibernate: update doctor set email=?,name=?,phone=?,room_number=?,specialization=? where id=?
+2025-12-27T09:34:18.860Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: updateDoctor
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_PageNumberApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.028">
+    <system-out><![CDATA[2025-12-27T09:34:18.868Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getDoctorWithPagination with args: [0, 5]
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 limit ?,?
+2025-12-27T09:34:18.877Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getDoctorWithPagination
+2025-12-27T09:34:18.881Z  WARN 14548 --- [           main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_PageSizeApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.015">
+    <system-out><![CDATA[2025-12-27T09:34:18.897Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getDoctorWithPagination with args: [1, 10]
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 limit ?,?
+Hibernate: select count(d1_0.id) from doctor d1_0
+2025-12-27T09:34:18.905Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getDoctorWithPagination
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_SortingPresent" classname="com.examly.springapp.SpringappApplicationTests" time="0.013">
+    <system-out><![CDATA[2025-12-27T09:34:18.913Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getDoctorWithPagination with args: [0, 5]
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 limit ?,?
+2025-12-27T09:34:18.917Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getDoctorWithPagination
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_ContentArrayExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.012">
+    <system-out><![CDATA[2025-12-27T09:34:18.927Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getDoctorWithPagination with args: [0, 5]
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 limit ?,?
+2025-12-27T09:34:18.931Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getDoctorWithPagination
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_TotalElementsExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.011">
+    <system-out><![CDATA[2025-12-27T09:34:18.940Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getDoctorWithPagination with args: [0, 5]
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 limit ?,?
+2025-12-27T09:34:18.944Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getDoctorWithPagination
+]]></system-out>
+  </testcase>
+  <testcase name="Day9_testPagination_TotalPagesExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.01">
+    <system-out><![CDATA[2025-12-27T09:34:18.951Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: getDoctorWithPagination with args: [0, 5]
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 limit ?,?
+2025-12-27T09:34:18.955Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: getDoctorWithPagination
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testAddPatient" classname="com.examly.springapp.SpringappApplicationTests" time="0.017">
+    <system-out><![CDATA[2025-12-27T09:34:18.965Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Entering: addPatient with args: [com.examly.springapp.model.Patient@2b6282bb]
+Hibernate: insert into patient (address,age,email,name,phone) values (?,?,?,?,?)
+2025-12-27T09:34:18.970Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Exiting: addPatient
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testGetPatientById" classname="com.examly.springapp.SpringappApplicationTests" time="0.01">
+    <system-out><![CDATA[2025-12-27T09:34:18.979Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Entering: getPatientById with args: [1]
+Hibernate: select p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone from patient p1_0 where p1_0.id=?
+2025-12-27T09:34:18.983Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Exiting: getPatientById
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testUpdatePatient" classname="com.examly.springapp.SpringappApplicationTests" time="0.016">
+    <system-out><![CDATA[2025-12-27T09:34:18.991Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Entering: updatePatient with args: [1, com.examly.springapp.model.Patient@46769bd6]
+Hibernate: select p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone from patient p1_0 where p1_0.id=?
+Hibernate: update patient set address=?,age=?,email=?,name=?,phone=? where id=?
+2025-12-27T09:34:18.999Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Exiting: updatePatient
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testAddDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.012">
+    <system-out><![CDATA[2025-12-27T09:34:19.007Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: addDoctor with args: [com.examly.springapp.model.Doctor@74de1e9d]
+Hibernate: insert into doctor (email,name,phone,room_number,specialization) values (?,?,?,?,?)
+2025-12-27T09:34:19.012Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: addDoctor
+]]></system-out>
+  </testcase>
+  <testcase name="Day10_testUpdateDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.016">
+    <system-out><![CDATA[2025-12-27T09:34:19.020Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Entering: updateDoctor with args: [1, com.examly.springapp.model.Doctor@50ade311]
+Hibernate: select count(*) from doctor d1_0 where d1_0.id=?
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 where d1_0.id=?
+Hibernate: update doctor set email=?,name=?,phone=?,room_number=?,specialization=? where id=?
+2025-12-27T09:34:19.030Z  INFO 14548 --- [           main] c.e.springapp.service.DoctorServiceImpl  : Exiting: updateDoctor
+]]></system-out>
+  </testcase>
+  <testcase name="Day11_testAddMedicalRecord" classname="com.examly.springapp.SpringappApplicationTests" time="0.017">
+    <system-out><![CDATA[2025-12-27T09:34:19.039Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Entering: addMedicalRecord with args: [com.examly.springapp.model.MedicalRecord@2f81d7f]
+Hibernate: insert into medical_record (diagnosis,patient_id,prescription) values (?,?,?)
+2025-12-27T09:34:19.046Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Exiting: addMedicalRecord
+]]></system-out>
+  </testcase>
+  <testcase name="testGetMedicalRecordsByPatient_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.046">
+    <system-out><![CDATA[2025-12-27T09:34:19.055Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Entering: addPatient with args: [com.examly.springapp.model.Patient@4d00b076]
+Hibernate: insert into patient (address,age,email,name,phone) values (?,?,?,?,?)
+2025-12-27T09:34:19.061Z  INFO 14548 --- [           main] c.e.s.service.PatientServiceImpl         : Exiting: addPatient
+2025-12-27T09:34:19.069Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Entering: addMedicalRecord with args: [com.examly.springapp.model.MedicalRecord@259d5279]
+Hibernate: insert into medical_record (diagnosis,patient_id,prescription) values (?,?,?)
+2025-12-27T09:34:19.076Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Exiting: addMedicalRecord
+2025-12-27T09:34:19.079Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Entering: getMedicalRecordByPatient with args: [2]
+Hibernate: select mr1_0.id,mr1_0.diagnosis,mr1_0.patient_id,mr1_0.prescription from medical_record mr1_0 left join patient p1_0 on p1_0.id=mr1_0.patient_id where p1_0.id=?
+Hibernate: select p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone from patient p1_0 where p1_0.id=?
+2025-12-27T09:34:19.095Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Exiting: getMedicalRecordByPatient
+]]></system-out>
+  </testcase>
+  <testcase name="testGetMedicalRecordsByPatient_Negative" classname="com.examly.springapp.SpringappApplicationTests" time="0.011">
+    <system-out><![CDATA[2025-12-27T09:34:19.102Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Entering: getMedicalRecordByPatient with args: [9999]
+Hibernate: select mr1_0.id,mr1_0.diagnosis,mr1_0.patient_id,mr1_0.prescription from medical_record mr1_0 left join patient p1_0 on p1_0.id=mr1_0.patient_id where p1_0.id=?
+2025-12-27T09:34:19.105Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Exiting: getMedicalRecordByPatient
+]]></system-out>
+  </testcase>
+  <testcase name="Day11_testGetMedicalRecordById" classname="com.examly.springapp.SpringappApplicationTests" time="0.009">
+    <system-out><![CDATA[2025-12-27T09:34:19.113Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Entering: getMedicalRecordById with args: [1]
+Hibernate: select mr1_0.id,mr1_0.diagnosis,p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone,mr1_0.prescription from medical_record mr1_0 left join patient p1_0 on p1_0.id=mr1_0.patient_id where mr1_0.id=?
+2025-12-27T09:34:19.117Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Exiting: getMedicalRecordById
+]]></system-out>
+  </testcase>
+  <testcase name="Day11_testUpdateMedicalRecord" classname="com.examly.springapp.SpringappApplicationTests" time="0.019">
+    <system-out><![CDATA[2025-12-27T09:34:19.124Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Entering: updateMedicalRecord with args: [1, com.examly.springapp.model.MedicalRecord@c9a18ed]
+Hibernate: select count(*) from medical_record mr1_0 where mr1_0.id=?
+Hibernate: select mr1_0.id,mr1_0.diagnosis,p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone,mr1_0.prescription from medical_record mr1_0 left join patient p1_0 on p1_0.id=mr1_0.patient_id where mr1_0.id=?
+Hibernate: update medical_record set diagnosis=?,patient_id=?,prescription=? where id=?
+2025-12-27T09:34:19.137Z  INFO 14548 --- [           main] c.e.s.service.MedicalRecordServiceImpl   : Exiting: updateMedicalRecord
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testAddAppointment" classname="com.examly.springapp.SpringappApplicationTests" time="0.021">
+    <system-out><![CDATA[2025-12-27T09:34:19.147Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Entering: addAppointment with args: [com.examly.springapp.model.Appointment@49e3b86b]
+Hibernate: insert into appointment (appointment_time,doctor_id,notes,patient_id,status) values (?,?,?,?,?)
+2025-12-27T09:34:19.156Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Exiting: addAppointment
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testGetAppointmentsByStatus_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.021">
+    <system-out><![CDATA[2025-12-27T09:34:19.169Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Entering: getAppointmentByStatus with args: [BOOKED]
+Hibernate: select a1_0.id,a1_0.appointment_time,a1_0.doctor_id,a1_0.notes,a1_0.patient_id,a1_0.status from appointment a1_0 where a1_0.status=?
+Hibernate: select d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization from doctor d1_0 where d1_0.id=?
+Hibernate: select p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone from patient p1_0 where p1_0.id=?
+2025-12-27T09:34:19.176Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Exiting: getAppointmentByStatus
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testGetAppointmentsByStatus_NoData" classname="com.examly.springapp.SpringappApplicationTests" time="0.008">
+    <system-out><![CDATA[2025-12-27T09:34:19.187Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Entering: getAppointmentByStatus with args: [CANCELLED]
+Hibernate: select a1_0.id,a1_0.appointment_time,a1_0.doctor_id,a1_0.notes,a1_0.patient_id,a1_0.status from appointment a1_0 where a1_0.status=?
+2025-12-27T09:34:19.190Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Exiting: getAppointmentByStatus
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testGetAppointmentById" classname="com.examly.springapp.SpringappApplicationTests" time="0.009">
+    <system-out><![CDATA[2025-12-27T09:34:19.195Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Entering: getAppointmentById with args: [1]
+Hibernate: select a1_0.id,a1_0.appointment_time,d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization,a1_0.notes,p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone,a1_0.status from appointment a1_0 left join doctor d1_0 on d1_0.id=a1_0.doctor_id left join patient p1_0 on p1_0.id=a1_0.patient_id where a1_0.id=?
+2025-12-27T09:34:19.199Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Exiting: getAppointmentById
+]]></system-out>
+  </testcase>
+  <testcase name="Day12_testUpdateAppointment" classname="com.examly.springapp.SpringappApplicationTests" time="0.018">
+    <system-out><![CDATA[2025-12-27T09:34:19.206Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Entering: updateAppointment with args: [1, com.examly.springapp.model.Appointment@5cf4c93]
+Hibernate: select count(*) from appointment a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.appointment_time,d1_0.id,d1_0.email,d1_0.name,d1_0.phone,d1_0.room_number,d1_0.specialization,a1_0.notes,p1_0.id,p1_0.address,p1_0.age,p1_0.email,p1_0.name,p1_0.phone,a1_0.status from appointment a1_0 left join doctor d1_0 on d1_0.id=a1_0.doctor_id left join patient p1_0 on p1_0.id=a1_0.patient_id where a1_0.id=?
+Hibernate: update appointment set appointment_time=?,doctor_id=?,notes=?,patient_id=?,status=? where id=?
+2025-12-27T09:34:19.218Z  INFO 14548 --- [           main] c.e.s.service.AppointmentServiceImpl     : Exiting: updateAppointment
+]]></system-out>
+  </testcase>
+  <testcase name="Day13_testExceptionDirectoryExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day13_testGlobalExceptionFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day14test_configuartion_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day15_testAOPLogFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.001"/>
+</testsuite>

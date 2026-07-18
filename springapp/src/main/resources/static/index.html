@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeLine - Multi-Specialty Hospital Management System</title>
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Google Material Icons & Fonts -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="material-icons">local_hospital</i>
+                <h1>LifeLine Admin</h1>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="menu-item active">
+                    <a data-tab="dashboard">
+                        <i class="material-icons">dashboard</i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a data-tab="patients">
+                        <i class="material-icons">people</i>
+                        <span>Patients</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a data-tab="doctors">
+                        <i class="material-icons">medical_services</i>
+                        <span>Doctors</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a data-tab="appointments">
+                        <i class="material-icons">calendar_today</i>
+                        <span>Appointments</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a data-tab="records">
+                        <i class="material-icons">assignment</i>
+                        <span>Medical Records</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>&copy; 2026 LifeLine Care v1.0</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navbar -->
+            <header class="top-navbar">
+                <div class="search-bar">
+                    <i class="material-icons">search</i>
+                    <input type="text" placeholder="Search files, patients...">
+                </div>
+                <div class="user-profile">
+                    <div class="api-status" id="backend-status">
+                        <span class="status-dot"></span>
+                        <span>Checking...</span>
+                    </div>
+                    <div class="profile-info">
+                        <div class="avatar">AD</div>
+                        <span style="font-weight: 600; font-size: 14px;">Administrator</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Body Contents -->
+            <div class="content-body">
+
+                <!-- 1. DASHBOARD TAB -->
+                <section id="dashboard-tab" class="page-tab active">
+                    <div class="page-header">
+                        <div>
+                            <h2>Hospital Overview</h2>
+                            <p>Real-time statistics and patient operations</p>
+                        </div>
+                        <button class="btn-primary" id="btn-book-appointment-dashboard">
+                            <i class="material-icons">add</i> Book Appointment
+                        </button>
+                    </div>
+
+                    <!-- Statistics Cards Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-info">
+                                <h3>Total Patients</h3>
+                                <div class="stat-value" id="stat-patients-count">0</div>
+                            </div>
+                            <div class="stat-icon-wrapper">
+                                <i class="material-icons">people</i>
+                            </div>
+                        </div>
+                        <div class="stat-card blue">
+                            <div class="stat-info">
+                                <h3>Active Doctors</h3>
+                                <div class="stat-value" id="stat-doctors-count">0</div>
+                            </div>
+                            <div class="stat-icon-wrapper">
+                                <i class="material-icons">medical_services</i>
+                            </div>
+                        </div>
+                        <div class="stat-card green">
+                            <div class="stat-info">
+                                <h3>Appointments</h3>
+                                <div class="stat-value" id="stat-appointments-count">0</div>
+                            </div>
+                            <div class="stat-icon-wrapper">
+                                <i class="material-icons">calendar_today</i>
+                            </div>
+                        </div>
+                        <div class="stat-card orange">
+                            <div class="stat-info">
+                                <h3>Medical Records</h3>
+                                <div class="stat-value" id="stat-records-count">0</div>
+                            </div>
+                            <div class="stat-icon-wrapper">
+                                <i class="material-icons">assignment</i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Bottom Sections Grid -->
+                    <div class="dashboard-sections">
+                        <!-- Recent Bookings Table -->
+                        <div class="section-card">
+                            <div class="section-header">
+                                <h3>Recent Appointments</h3>
+                                <button class="btn-text" onclick="switchTab('appointments')">View All</button>
+                            </div>
+                            <div class="table-wrapper">
+                                <table class="custom-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Patient</th>
+                                            <th>Doctor</th>
+                                            <th>Date & Time</th>
+                                            <th>Status</th>
+                                            <th>Notes</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="recent-appointments-tbody">
+                                        <!-- Javascript filled -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Quick Actions Side Panel -->
+                        <div class="section-card">
+                            <div class="section-header">
+                                <h3>Quick Actions</h3>
+                            </div>
+                            <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 8px;">
+                                <button class="btn-secondary" style="text-align: left; display: flex; align-items: center; gap: 12px; width: 100%;" id="btn-add-patient-dashboard">
+                                    <i class="material-icons" style="color:var(--color-primary);">person_add</i>
+                                    <span>Register New Patient</span>
+                                </button>
+                                <button class="btn-secondary" style="text-align: left; display: flex; align-items: center; gap: 12px; width: 100%;" onclick="openModal('doctor-modal')">
+                                    <i class="material-icons" style="color:var(--color-secondary);">add_moderator</i>
+                                    <span>Add Doctor Specialist</span>
+                                </button>
+                                <button class="btn-secondary" style="text-align: left; display: flex; align-items: center; gap: 12px; width: 100%;" onclick="openModal('record-modal')">
+                                    <i class="material-icons" style="color:var(--color-success);">post_add</i>
+                                    <span>Create Medical Record</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 2. PATIENTS TAB -->
+                <section id="patients-tab" class="page-tab">
+                    <div class="page-header">
+                        <div>
+                            <h2>Patient Registry</h2>
+                            <p>Manage and query registered hospital patients</p>
+                        </div>
+                        <button class="btn-primary" id="btn-add-patient">
+                            <i class="material-icons">person_add</i> Register Patient
+                        </button>
+                    </div>
+
+                    <div class="section-card">
+                        <div class="table-wrapper">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Patient ID</th>
+                                        <th>Name</th>
+                                        <th>Age</th>
+                                        <th>Phone</th>
+                                        <th>Address</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="patients-tbody">
+                                    <!-- Javascript filled -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. DOCTORS TAB -->
+                <section id="doctors-tab" class="page-tab">
+                    <div class="page-header">
+                        <div>
+                            <h2>Doctor Specialists</h2>
+                            <p>Manage hospital medical staff and departments</p>
+                        </div>
+                        <button class="btn-primary" id="btn-add-doctor">
+                            <i class="material-icons">person_add</i> Add Doctor
+                        </button>
+                    </div>
+
+                    <!-- Grid list for Doctors -->
+                    <div class="entity-grid" id="doctors-grid">
+                        <!-- Card elements populated via JS -->
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination" id="doctors-pagination">
+                        <!-- JS generated pagination -->
+                    </div>
+                </section>
+
+                <!-- 4. APPOINTMENTS TAB -->
+                <section id="appointments-tab" class="page-tab">
+                    <div class="page-header">
+                        <div>
+                            <h2>Appointment Bookings</h2>
+                            <p>Manage consultations and status updates</p>
+                        </div>
+                        <button class="btn-primary" id="btn-book-appointment">
+                            <i class="material-icons">add</i> Book Appointment
+                        </button>
+                    </div>
+
+                    <div class="section-card">
+                        <div class="filter-bar">
+                            <div class="filter-group">
+                                <button class="status-filter-btn btn-primary" data-status="all">All</button>
+                                <button class="status-filter-btn btn-secondary" data-status="Scheduled">Scheduled</button>
+                                <button class="status-filter-btn btn-secondary" data-status="Completed">Completed</button>
+                                <button class="status-filter-btn btn-secondary" data-status="Cancelled">Cancelled</button>
+                            </div>
+                        </div>
+                        <div class="table-wrapper">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Booking ID</th>
+                                        <th>Patient</th>
+                                        <th>Doctor</th>
+                                        <th>Date & Time</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="appointments-tbody">
+                                    <!-- Javascript filled -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. MEDICAL RECORDS TAB -->
+                <section id="records-tab" class="page-tab">
+                    <div class="page-header">
+                        <div>
+                            <h2>Medical History Logs</h2>
+                            <p>Diagnosis history and clinical prescriptions</p>
+                        </div>
+                        <button class="btn-primary" id="btn-add-record">
+                            <i class="material-icons">post_add</i> New Record
+                        </button>
+                    </div>
+
+                    <div class="section-card">
+                        <div class="filter-bar">
+                            <div class="filter-group">
+                                <label style="font-size: 14px; font-weight: 500; color:var(--color-text-muted);">Filter by Patient:</label>
+                                <select class="form-control" id="filter-record-patient" style="width: 220px; padding: 8px 12px; margin-bottom: 0;">
+                                    <option value="all">All Patients</option>
+                                    <!-- Options filled dynamically -->
+                                </select>
+                            </div>
+                        </div>
+                        <div class="table-wrapper">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Record ID</th>
+                                        <th>Patient Info</th>
+                                        <th>Diagnosis</th>
+                                        <th>Prescribed Treatment / Medication</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="records-tbody">
+                                    <!-- Javascript filled -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- -----------------------------------------------------------------------------
+         MODAL FORMS
+         ----------------------------------------------------------------------------- -->
+
+    <!-- Patient Registration Modal -->
+    <div class="modal" id="patient-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Register New Patient</h3>
+                <button class="modal-close"><i class="material-icons">close</i></button>
+            </div>
+            <form id="patient-form">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="pat-name">Full Name *</label>
+                        <input type="text" id="pat-name" class="form-control" required placeholder="e.g. John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="pat-email">Email Address</label>
+                        <input type="email" id="pat-email" class="form-control" placeholder="john.doe@example.com">
+                    </div>
+                    <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div>
+                            <label for="pat-phone">Phone Number *</label>
+                            <input type="tel" id="pat-phone" class="form-control" required placeholder="10-digit number">
+                        </div>
+                        <div>
+                            <label for="pat-age">Age *</label>
+                            <input type="number" id="pat-age" class="form-control" required min="1" max="120">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="pat-address">Residential Address</label>
+                        <textarea id="pat-address" class="form-control" placeholder="Complete address detail..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer" style="padding: 0 24px 24px 24px;">
+                    <button type="button" class="btn-secondary btn-cancel">Cancel</button>
+                    <button type="submit" class="btn-primary">Register</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Doctor Registration Modal -->
+    <div class="modal" id="doctor-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add Doctor Specialist</h3>
+                <button class="modal-close"><i class="material-icons">close</i></button>
+            </div>
+            <form id="doctor-form">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="doc-name">Doctor Name *</label>
+                        <input type="text" id="doc-name" class="form-control" required placeholder="e.g. Sarah Jenkins">
+                    </div>
+                    <div class="form-group">
+                        <label for="doc-email">Email Address *</label>
+                        <input type="email" id="doc-email" class="form-control" required placeholder="doctor@lifeline.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="doc-phone">Phone Number *</label>
+                        <input type="tel" id="doc-phone" class="form-control" required placeholder="Phone number">
+                    </div>
+                    <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div>
+                            <label for="doc-specialization">Specialization *</label>
+                            <input type="text" id="doc-specialization" class="form-control" required placeholder="e.g. Cardiology">
+                        </div>
+                        <div>
+                            <label for="doc-room">OPD Room Number *</label>
+                            <input type="number" id="doc-room" class="form-control" required min="1" max="999" placeholder="Room no.">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer" style="padding: 0 24px 24px 24px;">
+                    <button type="button" class="btn-secondary btn-cancel">Cancel</button>
+                    <button type="submit" class="btn-primary">Add Doctor</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Appointment Booking Modal -->
+    <div class="modal" id="appointment-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Book Patient Appointment</h3>
+                <button class="modal-close"><i class="material-icons">close</i></button>
+            </div>
+            <form id="appointment-form">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="app-patient-select">Select Patient *</label>
+                        <select id="app-patient-select" class="form-control" required>
+                            <option value="">Select Patient</option>
+                            <!-- Dynamically loaded -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="app-doctor-select">Select Specialist Doctor *</label>
+                        <select id="app-doctor-select" class="form-control" required>
+                            <option value="">Select Doctor</option>
+                            <!-- Dynamically loaded -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="app-datetime">Appointment Date & Time *</label>
+                        <input type="datetime-local" id="app-datetime" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="app-notes">Notes / Symptoms</label>
+                        <textarea id="app-notes" class="form-control" placeholder="Mention symptoms or reason for visit..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer" style="padding: 0 24px 24px 24px;">
+                    <button type="button" class="btn-secondary btn-cancel">Cancel</button>
+                    <button type="submit" class="btn-primary">Book Consultation</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Medical Record Creation Modal -->
+    <div class="modal" id="record-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add Medical Record</h3>
+                <button class="modal-close"><i class="material-icons">close</i></button>
+            </div>
+            <form id="record-form">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="record-patient-select">Patient *</label>
+                        <select id="record-patient-select" class="form-control" required>
+                            <option value="">Select Patient</option>
+                            <!-- Dynamically loaded -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="record-diagnosis">Clinical Diagnosis *</label>
+                        <input type="text" id="record-diagnosis" class="form-control" required placeholder="e.g. Acute Migraine, Type-2 Diabetes">
+                    </div>
+                    <div class="form-group">
+                        <label for="record-prescription">Prescribed Treatment & Medications *</label>
+                        <textarea id="record-prescription" class="form-control" required placeholder="e.g. Paracetamol 500mg (1-0-1), Rest 2 days"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer" style="padding: 0 24px 24px 24px;">
+                    <button type="button" class="btn-secondary btn-cancel">Cancel</button>
+                    <button type="submit" class="btn-primary">Add Record</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container"></div>
+
+    <!-- Application Script -->
+    <script src="js/app.js"></script>
+</body>
+</html>
